@@ -1,7 +1,7 @@
 fastapi==0.115.7
 uvicorn[standard]==0.35.0
 pydantic==2.11.7
-python-multipart==0.0.20
+python-multipart==0.0.31
 itsdangerous==2.2.0
 
 python-socketio==5.13.0
@@ -11,10 +11,10 @@ cryptography
 bcrypt==4.3.0
 argon2-cffi==25.1.0
 PyJWT[crypto]==2.10.1
-authlib==1.6.3
+authlib==1.6.12
 
-requests==2.32.5
-aiohttp==3.12.15
+requests==2.33.0
+aiohttp==3.14.1
 async-timeout
 aiocache
 aiofiles
@@ -53,11 +53,11 @@ anthropic
 google-genai==1.38.0
 google-generativeai==0.8.5
 
-langchain==0.3.27
+langchain==1.3.9
 langchain-community==0.3.29
 
 fake-useragent==2.2.0
-chromadb==1.0.20
+chromadb==1.5.9
 opensearch-py==2.8.0
 
 pymilvus==2.5.0
@@ -71,19 +71,19 @@ av==14.0.1 # Caution: Set due to FATAL FIPS SELFTEST FAILURE, see discussion htt
 transformers
 sentence-transformers==5.1.1
 accelerate
-pyarrow==20.0.0 # fix: pin pyarrow version to 20 for rpi compatibility #15897
+pyarrow==24.0.0 # fix: pin pyarrow version to 20 for rpi compatibility #15897
 einops==0.8.1 
 
 colbert-ai==0.2.21
 
 ftfy==6.2.3
-pypdf==6.0.0
+pypdf==6.12.0
 fpdf2==2.8.2
-pymdown-extensions==10.14.2
+pymdown-extensions==10.21.3
 docx2txt==0.8
 python-pptx==1.0.2
 unstructured==0.16.17
-nltk==3.9.1
+nltk==3.9.4
 Markdown==3.8.2
 pypandoc==1.15
 pandas==2.2.3
@@ -96,7 +96,7 @@ sentencepiece
 soundfile==0.13.1
 azure-ai-documentintelligence==1.0.2
 
-pillow==11.3.0
+pillow==12.2.0
 opencv-python-headless==4.11.0.86
 rapidocr-onnxruntime==1.4.4
 rank-bm25==0.2.2
@@ -119,7 +119,7 @@ google-auth-oauthlib
 
 ## Tests
 docker~=7.1.0
-pytest~=8.4.1
+pytest~=9.1.0
 pytest-docker~=3.1.1
 
 googleapis-common-protos==1.70.0
